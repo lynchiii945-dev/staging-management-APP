@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+body {
+  background-color: #f1f5f9; /* slate-100 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+}

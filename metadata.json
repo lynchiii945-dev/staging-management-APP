@@ -1,0 +1,6 @@
+{
+  "name": "脚手架任务管理系统",
+  "description": "移动端优先的脚手架搭设拆除全生命周期管理系统，支持工单申请、主管看版派单、班组现场拍照打卡验收及闭环流转。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
